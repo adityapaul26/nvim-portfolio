@@ -1,3 +1,5 @@
+@import "tailwindcss";
+
 /* Tokyo Night Theme Palette and Custom Neovim CSS Variables */
 :root {
   --bg-dark: #1e1e24;

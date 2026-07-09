@@ -26,7 +26,7 @@ import {
   User,
   Lightbulb,
   Calendar,
-  Mail
+  Mail,
 } from "lucide-react";
 
 // --- MOCK FILESYSTEM ---
@@ -60,9 +60,9 @@ I am a passionate Software Engineer and Full-Stack Developer who loves crafting 
 ## Why Neovim?
 Because productivity should match the speed of thought. Modal editing, keyboard-driven navigation, and infinite customizability make Neovim the ultimate development environment. This portfolio is a tribute to that workflow!
 
-_Use :help for editor shortcut commands, or navigate using standard Vim motions (h/j/k/l)!_`
-      }
-    ]
+_Use :help for editor shortcut commands, or navigate using standard Vim motions (h/j/k/l)!_`,
+      },
+    ],
   },
   {
     name: "skills",
@@ -81,7 +81,7 @@ Here are the languages I speak to computers:
 - **Python** (Advanced) - Used for scripting, data analysis, and AI/ML prototypes.
 - **C++ / C** (Intermediate) - Used for systems programming and algorithm challenges.
 - **Go** (Intermediate) - Building high-performance, concurrent backend microservices.
-- **HTML5 & CSS3** (Expert) - Crafting beautiful, responsive layouts from scratch.`
+- **HTML5 & CSS3** (Expert) - Crafting beautiful, responsive layouts from scratch.`,
       },
       {
         name: "frontend.md",
@@ -95,7 +95,7 @@ I love building smooth, interactive user experiences:
 - **State Management**: Redux Toolkit, Zustand, React Context.
 - **Styling**: Vanilla CSS, Tailwind CSS, Sass, CSS Modules.
 - **Animations**: Framer Motion, GSAP, WebGL (Three.js).
-- **Bundlers**: Vite, Webpack, Turbopack.`
+- **Bundlers**: Vite, Webpack, Turbopack.`,
       },
       {
         name: "backend.md",
@@ -108,7 +108,7 @@ Robust, scalable server-side systems:
 - **Runtimes & Frameworks**: Node.js, Express, Fastify, NestJS, FastAPI.
 - **Databases**: PostgreSQL, MySQL, MongoDB, SQLite, Redis.
 - **APIs**: RESTful APIs, GraphQL, WebSockets.
-- **Testing**: Jest, Cypress, Vitest, Playwright.`
+- **Testing**: Jest, Cypress, Vitest, Playwright.`,
       },
       {
         name: "tools_and_devops.md",
@@ -121,9 +121,9 @@ My developer toolkit and operational skills:
 - **Editor**: Neovim (using a highly customized Lua config!).
 - **OS/Shell**: Linux (Arch / Ubuntu), macOS, Bash/Zsh, tmux.
 - **DevOps**: Docker, Docker Compose, Git & GitHub Actions (CI/CD).
-- **Cloud/Hosting**: AWS, Vercel, Netlify, Render.`
-      }
-    ]
+- **Cloud/Hosting**: AWS, Vercel, Netlify, Render.`,
+      },
+    ],
   },
   {
     name: "projects",
@@ -147,7 +147,7 @@ A full-blown terminal simulation web app replicating a customized LazyVim editor
 - 📟 **ToggleTerm Terminal**: Open a real interactive shell simulation inside the editor using \`Ctrl+t\` or click the terminal tab!
 
 ## Tech Stack:
-- Next.js (React), TypeScript, Custom CSS Modules, Lucide Icons`
+- Next.js (React), TypeScript, Custom CSS Modules, Lucide Icons`,
       },
       {
         name: "collaborative-compiler.md",
@@ -161,7 +161,7 @@ A real-time, multi-user coding environment with active code compilation and shar
 - 🧑‍💻 **Real-time Collaboration**: Multi-cursor editor using Yjs and WebRTC/WebSockets.
 - ⚡ **Online Execution**: Sandbox container environment that compiles and executes Python, JS, C++, Go, and Rust.
 - 🛡️ **Secure Execution**: Code runs in isolated Docker containers with memory and CPU limit quotas.
-- 💬 **Live Chat & Voice**: Built-in messaging and WebRTC audio channels for paired programming sessions.`
+- 💬 **Live Chat & Voice**: Built-in messaging and WebRTC audio channels for paired programming sessions.`,
       },
       {
         name: "git-node-visualizer.md",
@@ -174,9 +174,9 @@ An interactive educational tool that visualizes Git operations (commit, branch, 
 ## Key Features:
 - 📊 **Dynamic Node Graph**: Renders repository state as an interactive SVG node graph.
 - 🛠️ **Git Command Emulator**: Interactive terminal where users run standard Git commands, showing immediate visual impact on the graph.
-- 🎓 **Guided Tutorials**: Interactive modules covering basic to advanced Git workflows (e.g., resolving conflicts, cherry-picking, interactive rebasing).`
-      }
-    ]
+- 🎓 **Guided Tutorials**: Interactive modules covering basic to advanced Git workflows (e.g., resolving conflicts, cherry-picking, interactive rebasing).`,
+      },
+    ],
   },
   {
     name: "experience",
@@ -199,9 +199,9 @@ An interactive educational tool that visualizes Git operations (commit, branch, 
 **StartupX Technologies** | *Jun 2022 – Dec 2023*
 - Designed and built real-time tracking systems using **Fastify**, **TypeScript**, and **WebSockets**.
 - Optimized database queries and index layouts in **PostgreSQL**, improving dashboard loading times by 50%.
-- Managed deployment pipelines using **GitHub Actions**, **Docker**, and **AWS ECS**.`
-      }
-    ]
+- Managed deployment pipelines using **GitHub Actions**, **Docker**, and **AWS ECS**.`,
+      },
+    ],
   },
   {
     name: "contact",
@@ -223,9 +223,9 @@ Let's connect! You can reach out to me through any of the channels below:
 
 ---
 
-*Tip: In Normal mode, type \`:q\` to go back to the home screen!*`
-      }
-    ]
+*Tip: In Normal mode, type \`:q\` to go back to the home screen!*`,
+      },
+    ],
   },
   {
     name: "help.txt",
@@ -263,8 +263,8 @@ Press \`:\` to enter command mode, then type one of these:
 - \`:q\`          : Close active buffer (quits to dashboard if last buffer).
 - \`:qa\`         : Close all files and return to dashboard.
 - \`:Lazy\`       : Open plugin manager.
-- \`:help\`       : Open this help file.`
-  }
+- \`:help\`       : Open this help file.`,
+  },
 ];
 
 // --- MOCK PLUGINS ---
@@ -277,40 +277,127 @@ interface PluginInfo {
 }
 
 const initialPlugins: PluginInfo[] = [
-  { name: "lazy.nvim", desc: "Plugin manager", time: 0.8, status: "loaded", version: "v10.15.2" },
-  { name: "telescope.nvim", desc: "Fuzzy finder finder", time: 2.1, status: "loaded", version: "v0.1.5" },
-  { name: "neo-tree.nvim", desc: "File explorer sidebar", time: 1.8, status: "loaded", version: "v3.15" },
-  { name: "lualine.nvim", desc: "Sleek statusline", time: 0.9, status: "loaded", version: "v0.8.2" },
-  { name: "bufferline.nvim", desc: "Tabs and buffers manager", time: 1.1, status: "loaded", version: "v4.5.0" },
-  { name: "nvim-treesitter", desc: "Syntax highlighting and parser", time: 3.4, status: "loaded", version: "v0.9.1" },
-  { name: "tokyonight.nvim", desc: "Visual theme", time: 0.5, status: "loaded", version: "v2.4" },
-  { name: "gitsigns.nvim", desc: "Git decorations in signcolumn", time: 0.7, status: "loaded", version: "v0.7.0" },
-  { name: "toggleterm.nvim", desc: "Terminal toggle overlay", time: 0.6, status: "loaded", version: "v2.9.0" },
-  { name: "nvim-cmp", desc: "Autocompletion engine", time: 1.2, status: "loaded", version: "v0.0.1" },
-  { name: "mason.nvim", desc: "LSP/DAP/Linter package installer", time: 1.6, status: "loaded", version: "v1.8" },
-  { name: "mini.animate", desc: "Animations utility", time: 1.4, status: "loaded", version: "v0.11" }
+  {
+    name: "lazy.nvim",
+    desc: "Plugin manager",
+    time: 0.8,
+    status: "loaded",
+    version: "v10.15.2",
+  },
+  {
+    name: "telescope.nvim",
+    desc: "Fuzzy finder finder",
+    time: 2.1,
+    status: "loaded",
+    version: "v0.1.5",
+  },
+  {
+    name: "neo-tree.nvim",
+    desc: "File explorer sidebar",
+    time: 1.8,
+    status: "loaded",
+    version: "v3.15",
+  },
+  {
+    name: "lualine.nvim",
+    desc: "Sleek statusline",
+    time: 0.9,
+    status: "loaded",
+    version: "v0.8.2",
+  },
+  {
+    name: "bufferline.nvim",
+    desc: "Tabs and buffers manager",
+    time: 1.1,
+    status: "loaded",
+    version: "v4.5.0",
+  },
+  {
+    name: "nvim-treesitter",
+    desc: "Syntax highlighting and parser",
+    time: 3.4,
+    status: "loaded",
+    version: "v0.9.1",
+  },
+  {
+    name: "tokyonight.nvim",
+    desc: "Visual theme",
+    time: 0.5,
+    status: "loaded",
+    version: "v2.4",
+  },
+  {
+    name: "gitsigns.nvim",
+    desc: "Git decorations in signcolumn",
+    time: 0.7,
+    status: "loaded",
+    version: "v0.7.0",
+  },
+  {
+    name: "toggleterm.nvim",
+    desc: "Terminal toggle overlay",
+    time: 0.6,
+    status: "loaded",
+    version: "v2.9.0",
+  },
+  {
+    name: "nvim-cmp",
+    desc: "Autocompletion engine",
+    time: 1.2,
+    status: "loaded",
+    version: "v0.0.1",
+  },
+  {
+    name: "mason.nvim",
+    desc: "LSP/DAP/Linter package installer",
+    time: 1.6,
+    status: "loaded",
+    version: "v1.8",
+  },
+  {
+    name: "mini.animate",
+    desc: "Animations utility",
+    time: 1.4,
+    status: "loaded",
+    version: "v0.11",
+  },
 ];
 
 export default function Home() {
   // --- STATE ---
-  const [view, setView] = useState<"dashboard" | "editor" | "lazy" | "goodbye">("dashboard");
-  const [fileSystemState, setFileSystemState] = useState<FileNode[]>(initialFileSystem);
-  
+  const [view, setView] = useState<"dashboard" | "editor" | "lazy" | "goodbye">(
+    "dashboard",
+  );
+  const [fileSystemState, setFileSystemState] =
+    useState<FileNode[]>(initialFileSystem);
+
   // Dashboard selections
   const [selectedMenuIndex, setSelectedMenuIndex] = useState(0);
 
   // Editor states
   const [openBuffers, setOpenBuffers] = useState<string[]>([]);
   const [activeBufferPath, setActiveBufferPath] = useState<string | null>(null);
-  const [vimMode, setVimMode] = useState<"NORMAL" | "INSERT" | "COMMAND">("NORMAL");
+  const [vimMode, setVimMode] = useState<"NORMAL" | "INSERT" | "COMMAND">(
+    "NORMAL",
+  );
   const [sidebarOpen, setSidebarOpen] = useState(true);
-  const [expandedFolders, setExpandedFolders] = useState<Set<string>>(new Set(["/aditya-paul", "/skills", "/projects", "/experience", "/contact"]));
-  const [bufferContents, setBufferContents] = useState<Record<string, string>>({});
+  const [expandedFolders, setExpandedFolders] = useState<Set<string>>(
+    new Set([
+      "/aditya-paul",
+      "/skills",
+      "/projects",
+      "/experience",
+      "/contact",
+    ]),
+  );
+  const [bufferContents, setBufferContents] = useState<Record<string, string>>(
+    {},
+  );
   const [undoHistory, setUndoHistory] = useState<Record<string, string[]>>({});
-  
+
   // Cursor
   const [cursorLine, setCursorLine] = useState(0); // 0-indexed line
-  const [cursorCol, setCursorCol] = useState(0);   // 0-indexed character
+  const [cursorCol, setCursorCol] = useState(0); // 0-indexed character
 
   // Telescope
   const [telescopeOpen, setTelescopeOpen] = useState(false);
@@ -320,14 +407,20 @@ export default function Home() {
 
   // Command mode
   const [cmdInput, setCmdInput] = useState("");
-  const [toasts, setToasts] = useState<Array<{ id: string; message: string; type: "info" | "success" | "warn" | "error" }>>([]);
+  const [toasts, setToasts] = useState<
+    Array<{
+      id: string;
+      message: string;
+      type: "info" | "success" | "warn" | "error";
+    }>
+  >([]);
 
   // Terminal Buffer
   const [terminalOpen, setTerminalOpen] = useState(false);
   const [terminalHistory, setTerminalHistory] = useState<string[]>([
     "Welcome to ToggleTerm simulation! Type 'help' for options.",
     "Try running 'neofetch' to see system statistics.",
-    ""
+    "",
   ]);
   const [terminalInput, setTerminalInput] = useState("");
 
@@ -354,7 +447,10 @@ export default function Home() {
   }, [fileSystemState]);
 
   // Toast Utility
-  const showToast = (message: string, type: "info" | "success" | "warn" | "error" = "info") => {
+  const showToast = (
+    message: string,
+    type: "info" | "success" | "warn" | "error" = "info",
+  ) => {
     const id = Math.random().toString(36).substr(2, 9);
     setToasts((prev) => [...prev, { id, message, type }]);
     setTimeout(() => {
@@ -456,21 +552,46 @@ export default function Home() {
 
   // Dashboard options
   const dashboardMenu = [
-    { label: "Aditya Paul", key: "a", icon: <User size={16} />, action: () => {
-      handleOpenFile("/aditya-paul/about_me.md");
-    }},
-    { label: "Projects", key: "p", icon: <Folder size={16} />, action: () => {
-      handleOpenFile("/projects/neovim-portfolio.md");
-    }},
-    { label: "Skills", key: "s", icon: <Lightbulb size={16} />, action: () => {
-      handleOpenFile("/skills/languages.md");
-    }},
-    { label: "Exp", key: "e", icon: <Calendar size={16} />, action: () => {
-      handleOpenFile("/experience/resume.md");
-    }},
-    { label: "Contact", key: "c", icon: <Mail size={16} />, action: () => {
-      handleOpenFile("/contact/socials.md");
-    }}
+    {
+      label: "Aditya Paul",
+      key: "a",
+      icon: <User size={16} />,
+      action: () => {
+        handleOpenFile("/aditya-paul/about_me.md");
+      },
+    },
+    {
+      label: "Projects",
+      key: "p",
+      icon: <Folder size={16} />,
+      action: () => {
+        handleOpenFile("/projects/neovim-portfolio.md");
+      },
+    },
+    {
+      label: "Skills",
+      key: "s",
+      icon: <Lightbulb size={16} />,
+      action: () => {
+        handleOpenFile("/skills/languages.md");
+      },
+    },
+    {
+      label: "Exp",
+      key: "e",
+      icon: <Calendar size={16} />,
+      action: () => {
+        handleOpenFile("/experience/resume.md");
+      },
+    },
+    {
+      label: "Contact",
+      key: "c",
+      icon: <Mail size={16} />,
+      action: () => {
+        handleOpenFile("/contact/socials.md");
+      },
+    },
   ];
 
   // --- KEYBOARD LISTENERS ---
@@ -484,11 +605,16 @@ export default function Home() {
         } else if (e.key === "ArrowDown" || (e.ctrlKey && e.key === "j")) {
           e.preventDefault();
           const filtered = getFilteredFiles();
-          setTelescopeIndex((prev) => (prev + 1) % Math.max(1, filtered.length));
+          setTelescopeIndex(
+            (prev) => (prev + 1) % Math.max(1, filtered.length),
+          );
         } else if (e.key === "ArrowUp" || (e.ctrlKey && e.key === "k")) {
           e.preventDefault();
           const filtered = getFilteredFiles();
-          setTelescopeIndex((prev) => (prev - 1 + filtered.length) % Math.max(1, filtered.length));
+          setTelescopeIndex(
+            (prev) =>
+              (prev - 1 + filtered.length) % Math.max(1, filtered.length),
+          );
         } else if (e.key === "Enter") {
           e.preventDefault();
           const filtered = getFilteredFiles();
@@ -524,12 +650,16 @@ export default function Home() {
         if (e.key === "j") {
           setSelectedMenuIndex((prev) => (prev + 1) % dashboardMenu.length);
         } else if (e.key === "k") {
-          setSelectedMenuIndex((prev) => (prev - 1 + dashboardMenu.length) % dashboardMenu.length);
+          setSelectedMenuIndex(
+            (prev) => (prev - 1 + dashboardMenu.length) % dashboardMenu.length,
+          );
         } else if (e.key === "Enter") {
           dashboardMenu[selectedMenuIndex].action();
         } else {
           // Direct Hotkeys
-          const match = dashboardMenu.find((item) => item.key === e.key.toLowerCase());
+          const match = dashboardMenu.find(
+            (item) => item.key === e.key.toLowerCase(),
+          );
           if (match) {
             match.action();
           }
@@ -611,7 +741,9 @@ export default function Home() {
         }
 
         // Navigate Cursor in Normal Mode
-        const lines = activeBufferPath ? (bufferContents[activeBufferPath] || "").split("\n") : [];
+        const lines = activeBufferPath
+          ? (bufferContents[activeBufferPath] || "").split("\n")
+          : [];
         if (lines.length > 0) {
           if (e.key === "k" || e.key === "ArrowUp") {
             e.preventDefault();
@@ -632,8 +764,14 @@ export default function Home() {
             if (activeBufferPath && undoHistory[activeBufferPath]?.length > 0) {
               const hist = undoHistory[activeBufferPath];
               const prevContent = hist[hist.length - 1];
-              setBufferContents((prev) => ({ ...prev, [activeBufferPath]: prevContent }));
-              setUndoHistory((prev) => ({ ...prev, [activeBufferPath]: hist.slice(0, -1) }));
+              setBufferContents((prev) => ({
+                ...prev,
+                [activeBufferPath]: prevContent,
+              }));
+              setUndoHistory((prev) => ({
+                ...prev,
+                [activeBufferPath]: hist.slice(0, -1),
+              }));
               showToast("Undo change", "info");
             }
           }
@@ -643,7 +781,20 @@ export default function Home() {
 
     window.addEventListener("keydown", handleKeyDown);
     return () => window.removeEventListener("keydown", handleKeyDown);
-  }, [view, vimMode, selectedMenuIndex, telescopeOpen, activeBufferPath, bufferContents, cursorLine, cursorCol, telescopeIndex, cmdInput, terminalOpen, undoHistory]);
+  }, [
+    view,
+    vimMode,
+    selectedMenuIndex,
+    telescopeOpen,
+    activeBufferPath,
+    bufferContents,
+    cursorLine,
+    cursorCol,
+    telescopeIndex,
+    cmdInput,
+    terminalOpen,
+    undoHistory,
+  ]);
 
   // Adjust cursor column limit on line change
   useEffect(() => {
@@ -677,16 +828,19 @@ export default function Home() {
 
     // Save history for undo (max 20 states)
     const prevHistory = undoHistory[activeBufferPath] || [];
-    if (prevHistory.length === 0 || prevHistory[prevHistory.length - 1] !== oldContent) {
+    if (
+      prevHistory.length === 0 ||
+      prevHistory[prevHistory.length - 1] !== oldContent
+    ) {
       setUndoHistory((prev) => ({
         ...prev,
-        [activeBufferPath]: [...prevHistory.slice(-19), oldContent]
+        [activeBufferPath]: [...prevHistory.slice(-19), oldContent],
       }));
     }
 
     setBufferContents((prev) => ({
       ...prev,
-      [activeBufferPath]: newContent
+      [activeBufferPath]: newContent,
     }));
 
     // Update cursor position from textarea
@@ -696,7 +850,9 @@ export default function Home() {
     setCursorCol(linesUpToCursor[linesUpToCursor.length - 1].length);
   };
 
-  const handleTextareaSelect = (e: React.SyntheticEvent<HTMLTextAreaElement>) => {
+  const handleTextareaSelect = (
+    e: React.SyntheticEvent<HTMLTextAreaElement>,
+  ) => {
     const target = e.target as HTMLTextAreaElement;
     const selStart = target.selectionStart;
     const content = target.value;
@@ -709,14 +865,19 @@ export default function Home() {
   const getFilteredFiles = () => {
     const files = getAllFiles(fileSystemState);
     if (!telescopeQuery) return files;
-    
+
     if (telescopeType === "files") {
-      return files.filter((f) => f.name.toLowerCase().includes(telescopeQuery.toLowerCase()));
+      return files.filter((f) =>
+        f.name.toLowerCase().includes(telescopeQuery.toLowerCase()),
+      );
     } else {
       // Grep text in files
-      return files.filter((f) => 
-        f.name.toLowerCase().includes(telescopeQuery.toLowerCase()) || 
-        (bufferContents[f.path] || "").toLowerCase().includes(telescopeQuery.toLowerCase())
+      return files.filter(
+        (f) =>
+          f.name.toLowerCase().includes(telescopeQuery.toLowerCase()) ||
+          (bufferContents[f.path] || "")
+            .toLowerCase()
+            .includes(telescopeQuery.toLowerCase()),
       );
     }
   };
@@ -733,14 +894,17 @@ export default function Home() {
       setTerminalInput("");
       return;
     } else if (trimmed === "help") {
-      response = "Available commands: clear, help, ls, cat [file], neofetch, exit";
+      response =
+        "Available commands: clear, help, ls, cat [file], neofetch, exit";
     } else if (trimmed === "ls") {
-      response = fileSystemState.map(n => n.name).join("    ");
+      response = fileSystemState.map((n) => n.name).join("    ");
     } else if (trimmed.startsWith("cat ")) {
       const fileName = trimmed.split(" ")[1];
       const allFiles = getAllFiles(fileSystemState);
-      const file = allFiles.find(f => f.name === fileName);
-      response = file ? (bufferContents[file.path] || "") : `cat: ${fileName}: No such file`;
+      const file = allFiles.find((f) => f.name === fileName);
+      response = file
+        ? bufferContents[file.path] || ""
+        : `cat: ${fileName}: No such file`;
     } else if (trimmed === "exit") {
       setTerminalOpen(false);
       setTerminalInput("");
@@ -767,7 +931,7 @@ export default function Home() {
       ...prev,
       `$ ${trimmed}`,
       ...response.split("\n"),
-      ""
+      "",
     ]);
     setTerminalInput("");
   };
@@ -792,14 +956,21 @@ export default function Home() {
             style={{ paddingLeft }}
           >
             <span className="sidebar-chevron">
-              {isExpanded ? <ChevronDown size={14} /> : <ChevronRight size={14} />}
+              {isExpanded ? (
+                <ChevronDown size={14} />
+              ) : (
+                <ChevronRight size={14} />
+              )}
             </span>
             <span className="sidebar-icon dir-icon">
               {isExpanded ? <FolderOpen size={14} /> : <Folder size={14} />}
             </span>
-            <span className="sidebar-label font-bold text-white">{node.name}</span>
+            <span className="sidebar-label font-bold text-white">
+              {node.name}
+            </span>
           </button>
-          {isExpanded && node.children?.map((child) => renderSidebarNode(child, depth + 1))}
+          {isExpanded &&
+            node.children?.map((child) => renderSidebarNode(child, depth + 1))}
         </div>
       );
     }
@@ -812,10 +983,14 @@ export default function Home() {
         style={{ paddingLeft }}
       >
         <span className="sidebar-chevron-placeholder" />
-        <span className={`sidebar-icon file-icon ${isSelected ? "text-cyan" : "text-gray"}`}>
+        <span
+          className={`sidebar-icon file-icon ${isSelected ? "text-cyan" : "text-gray"}`}
+        >
           <FileText size={14} />
         </span>
-        <span className={`sidebar-label ${isSelected ? "active-text" : ""}`}>{node.name}</span>
+        <span className={`sidebar-label ${isSelected ? "active-text" : ""}`}>
+          {node.name}
+        </span>
       </button>
     );
   };
@@ -832,25 +1007,33 @@ export default function Home() {
 
       if (line.startsWith("# ")) {
         lineClass = "ts-h1";
-        renderedContent = <span className="text-blue font-bold text-lg">{line}</span>;
+        renderedContent = (
+          <span className="text-blue font-bold text-lg">{line}</span>
+        );
       } else if (line.startsWith("## ")) {
         lineClass = "ts-h2";
-        renderedContent = <span className="text-purple font-bold text-md">{line}</span>;
+        renderedContent = (
+          <span className="text-purple font-bold text-md">{line}</span>
+        );
       } else if (line.startsWith("### ")) {
         lineClass = "ts-h3";
         renderedContent = <span className="text-cyan font-bold">{line}</span>;
       } else if (line.startsWith("- ") || line.startsWith("* ")) {
         renderedContent = (
           <span>
-            <span className="text-orange font-bold">{line.substring(0, 2)}</span>
+            <span className="text-orange font-bold">
+              {line.substring(0, 2)}
+            </span>
             <span className="text-fg-main">{line.substring(2)}</span>
           </span>
         );
       } else if (line.startsWith("    - ") || line.startsWith("    * ")) {
         renderedContent = (
           <span>
-            <span className="text-fg-dark">    </span>
-            <span className="text-orange font-bold">{line.substring(4, 6)}</span>
+            <span className="text-fg-dark"> </span>
+            <span className="text-orange font-bold">
+              {line.substring(4, 6)}
+            </span>
             <span className="text-fg-main">{line.substring(6)}</span>
           </span>
         );
@@ -858,13 +1041,28 @@ export default function Home() {
         // Simple bold parser
         const parts = line.split("**");
         renderedContent = parts.map((part, i) =>
-          i % 2 === 1 ? <strong key={i} className="text-yellow">{part}</strong> : <span key={i}>{part}</span>
+          i % 2 === 1 ? (
+            <strong key={i} className="text-yellow">
+              {part}
+            </strong>
+          ) : (
+            <span key={i}>{part}</span>
+          ),
         );
       } else if (line.includes("`")) {
         // Simple inline code parser
         const parts = line.split("`");
         renderedContent = parts.map((part, i) =>
-          i % 2 === 1 ? <code key={i} className="text-orange bg-opacity-10 bg-orange px-1 rounded font-semibold">{part}</code> : <span key={i}>{part}</span>
+          i % 2 === 1 ? (
+            <code
+              key={i}
+              className="text-orange bg-opacity-10 bg-orange px-1 rounded font-semibold"
+            >
+              {part}
+            </code>
+          ) : (
+            <span key={i}>{part}</span>
+          ),
         );
       } else if (line.startsWith("> ")) {
         renderedContent = <span className="text-green italic">{line}</span>;
@@ -873,13 +1071,18 @@ export default function Home() {
       const isCurrentLine = idx === cursorLine;
 
       return (
-        <div key={idx} className={`editor-line-row ${isCurrentLine ? "bg-selection bg-opacity-20" : ""}`}>
+        <div
+          key={idx}
+          className={`editor-line-row ${isCurrentLine ? "bg-selection bg-opacity-20" : ""}`}
+        >
           {/* Relative/Absolute line number */}
           <div className="line-number-gutter">
             {isCurrentLine ? (
               <span className="line-num-active">{idx + 1}</span>
             ) : (
-              <span className="line-num-relative">{Math.abs(idx - cursorLine)}</span>
+              <span className="line-num-relative">
+                {Math.abs(idx - cursorLine)}
+              </span>
             )}
           </div>
           {/* Text content with artificial blinking block cursor in Normal mode */}
@@ -920,8 +1123,9 @@ export default function Home() {
         <div className="dashboard-container">
           <div className="logo-wrapper">
             <div className="ascii-logo">
-{` █████╗ ██████╗ ██╗████████╗██╗   ██╗ █████╗      ██████╗  █████╗ ██╗   ██╗██╗     
-██╔══██╗██╔══██╗██║╚══██╔══╝╚██╗ ██╔╝██╔══██╗     ██╔══██╗██╔══██╗██║   ██║██║     
+              {` 
+ █████╗ ██████╗ ██╗████████╗██╗    ██╗ █████╗      ██████╗  █████╗ ██╗   ██╗██╗     
+██╔══██╗██╔══██╗██║╚══██╔══╝╚██╗  ██╔╝██╔══██╗     ██╔══██╗██╔══██╗██║   ██║██║     
 ███████║██║  ██║██║   ██║     ╚████╔╝ ███████║     ██████╔╝███████║██║   ██║██║     
 ██╔══██║██║  ██║██║   ██║      ╚██╔╝  ██╔══██║     ██╔═══╝ ██╔══██║██║   ██║██║     
 ██║  ██║██████╔╝██║   ██║       ██║   ██║  ██║     ██║     ██║  ██║╚██████╔╝███████╗
@@ -941,7 +1145,7 @@ export default function Home() {
               // Highlight the first word's first letter for visual accuracy
               const firstWord = labelWords[0];
               const restWords = labelWords.slice(1).join(" ");
-              
+
               return (
                 <button
                   key={item.key}
@@ -956,7 +1160,9 @@ export default function Home() {
                           <span className="selected-menu-cursor font-bold bg-white text-black px-0.5 mr-0.5">
                             {firstWord.charAt(0)}
                           </span>
-                          <span>{firstWord.substring(1)} {restWords}</span>
+                          <span>
+                            {firstWord.substring(1)} {restWords}
+                          </span>
                         </>
                       ) : (
                         <span>{item.label}</span>
@@ -972,8 +1178,8 @@ export default function Home() {
           <div className="footer-stats">
             <span className="stat-icon">⚡</span>
             <span>
-              Neovim loaded <span className="stat-highlight">49</span> plugins in{" "}
-              <span className="stat-time">12.5ms</span>
+              Neovim loaded <span className="stat-highlight">49</span> plugins
+              in <span className="stat-time">12.5ms</span>
             </span>
           </div>
         </div>
@@ -991,15 +1197,24 @@ export default function Home() {
                 <span className="font-bold text-white">lazy.nvim</span>
                 <span className="text-fg-dark">Plugins management</span>
               </div>
-              <button onClick={() => setView("dashboard")} className="close-btn">
+              <button
+                onClick={() => setView("dashboard")}
+                className="close-btn"
+              >
                 <X size={16} />
               </button>
             </div>
-            
+
             <div className="lazy-stats-bar">
-              <span className="stat-box"><span className="text-green font-bold">12</span> Loaded</span>
-              <span className="stat-box"><span className="text-yellow font-bold">0</span> Startup</span>
-              <span className="stat-box"><span className="text-cyan font-bold">12.5ms</span> Load Time</span>
+              <span className="stat-box">
+                <span className="text-green font-bold">12</span> Loaded
+              </span>
+              <span className="stat-box">
+                <span className="text-yellow font-bold">0</span> Startup
+              </span>
+              <span className="stat-box">
+                <span className="text-cyan font-bold">12.5ms</span> Load Time
+              </span>
             </div>
 
             <div className="lazy-content-grid">
@@ -1012,19 +1227,27 @@ export default function Home() {
                   Press &lt;Esc&gt; or &lt;q&gt; to close
                 </div>
               </div>
-              
+
               <div className="lazy-plugins-list scrollable">
                 {initialPlugins.map((plugin) => (
                   <div key={plugin.name} className="plugin-item-card">
                     <div className="plugin-card-header">
                       <div className="flex items-center gap-2">
                         <Check size={14} className="text-green" />
-                        <span className="font-semibold text-white">{plugin.name}</span>
-                        <span className="text-xs px-1 bg-border rounded text-fg-dark">{plugin.version}</span>
+                        <span className="font-semibold text-white">
+                          {plugin.name}
+                        </span>
+                        <span className="text-xs px-1 bg-border rounded text-fg-dark">
+                          {plugin.version}
+                        </span>
                       </div>
-                      <span className="text-xs text-yellow">{plugin.time}ms</span>
+                      <span className="text-xs text-yellow">
+                        {plugin.time}ms
+                      </span>
                     </div>
-                    <div className="text-xs text-fg-dark mt-1">{plugin.desc}</div>
+                    <div className="text-xs text-fg-dark mt-1">
+                      {plugin.desc}
+                    </div>
                   </div>
                 ))}
               </div>
@@ -1038,10 +1261,9 @@ export default function Home() {
       {/* ========================================================================= */}
       {view === "editor" && (
         <div className="editor-view-container">
-          
           {/* --- TOP TAB BUFFERLINE --- */}
           <div className="bufferline-bar">
-            <div className="flex flex-1 items-center overflow-x-auto gap-0.5">
+            <div className="buffer-tabs-list flex flex-1 items-center overflow-x-auto gap-0.5">
               {openBuffers.map((path) => {
                 const isActive = activeBufferPath === path;
                 const fileName = path.split("/").pop() || "";
@@ -1054,8 +1276,13 @@ export default function Home() {
                       setVimMode("NORMAL");
                     }}
                   >
-                    <FileText size={12} className={isActive ? "text-cyan" : "text-fg-dark"} />
-                    <span className="text-xs truncate max-w-[120px]">{fileName}</span>
+                    <FileText
+                      size={12}
+                      className={isActive ? "text-cyan" : "text-fg-dark"}
+                    />
+                    <span className="text-xs truncate max-w-[120px]">
+                      {fileName}
+                    </span>
                     <button
                       onClick={(e) => {
                         e.stopPropagation();
@@ -1070,16 +1297,23 @@ export default function Home() {
               })}
 
               {openBuffers.length === 0 && (
-                <div className="px-4 text-xs text-fg-dark italic">No buffers open</div>
+                <div className="px-4 text-xs text-fg-dark italic">
+                  No buffers open
+                </div>
               )}
             </div>
 
             <div className="flex items-center px-4 gap-4 text-xs">
-              <button onClick={() => setView("dashboard")} className="hover:text-blue flex items-center gap-1">
+              <button
+                onClick={() => setView("dashboard")}
+                className="hover:text-blue flex items-center gap-1"
+              >
                 <RotateCcw size={12} /> Dashboard
               </button>
               <span className="text-fg-dark">|</span>
-              <span className={`font-semibold ${vimMode === "NORMAL" ? "text-green" : vimMode === "INSERT" ? "text-blue" : "text-orange"}`}>
+              <span
+                className={`font-semibold ${vimMode === "NORMAL" ? "text-green" : vimMode === "INSERT" ? "text-blue" : "text-orange"}`}
+              >
                 -- {vimMode} --
               </span>
             </div>
@@ -1087,13 +1321,17 @@ export default function Home() {
 
           {/* --- MAIN WORKSPACE GRID --- */}
           <div className="workspace-grid">
-            
             {/* --- LEFT SIDEBAR (NEO-TREE) --- */}
             {sidebarOpen && (
               <div className="sidebar-neo-tree">
                 <div className="sidebar-header">
-                  <span className="font-bold text-white text-xs uppercase tracking-wider">Neo-Tree</span>
-                  <button onClick={() => setSidebarOpen(false)} className="close-btn text-fg-dark hover:text-white">
+                  <span className="font-bold text-white text-xs uppercase tracking-wider">
+                    Neo-Tree
+                  </span>
+                  <button
+                    onClick={() => setSidebarOpen(false)}
+                    className="close-btn text-fg-dark hover:text-white"
+                  >
                     <X size={12} />
                   </button>
                 </div>
@@ -1113,9 +1351,13 @@ export default function Home() {
                   {vimMode === "INSERT" ? (
                     <div className="insert-mode-editor-container">
                       <div className="insert-gutter">
-                        {((bufferContents[activeBufferPath] || "").split("\n")).map((_, idx) => (
-                          <div key={idx} className="line-num-relative">{idx + 1}</div>
-                        ))}
+                        {(bufferContents[activeBufferPath] || "")
+                          .split("\n")
+                          .map((_, idx) => (
+                            <div key={idx} className="line-num-relative">
+                              {idx + 1}
+                            </div>
+                          ))}
                       </div>
                       <textarea
                         ref={textareaRef}
@@ -1134,7 +1376,9 @@ export default function Home() {
                     </div>
                   ) : (
                     <div className="treesitter-preview-container scrollable">
-                      {renderTreesitterCode(bufferContents[activeBufferPath] || "")}
+                      {renderTreesitterCode(
+                        bufferContents[activeBufferPath] || "",
+                      )}
                     </div>
                   )}
                 </div>
@@ -1142,9 +1386,13 @@ export default function Home() {
                 <div className="empty-workspace-screen">
                   <div className="text-center p-8 bg-bg-sidebar border border-border rounded max-w-sm">
                     <Zap size={32} className="text-blue mx-auto mb-4" />
-                    <h3 className="font-bold text-white mb-2">No Active File</h3>
+                    <h3 className="font-bold text-white mb-2">
+                      No Active File
+                    </h3>
                     <p className="text-xs text-fg-dark mb-4">
-                      Select a file from the sidebar Neo-Tree or press <code className="text-orange font-bold">f</code> to search files.
+                      Select a file from the sidebar Neo-Tree or press{" "}
+                      <code className="text-orange font-bold">f</code> to search
+                      files.
                     </p>
                     <button
                       onClick={() => {
@@ -1167,9 +1415,14 @@ export default function Home() {
                   <div className="terminal-header">
                     <div className="flex items-center gap-2">
                       <Terminal size={14} className="text-green" />
-                      <span className="font-semibold text-xs text-white">ToggleTerm (Simulation)</span>
+                      <span className="font-semibold text-xs text-white">
+                        ToggleTerm (Simulation)
+                      </span>
                     </div>
-                    <button onClick={() => setTerminalOpen(false)} className="close-btn text-fg-dark hover:text-white">
+                    <button
+                      onClick={() => setTerminalOpen(false)}
+                      className="close-btn text-fg-dark hover:text-white"
+                    >
                       <X size={12} />
                     </button>
                   </div>
@@ -1182,8 +1435,13 @@ export default function Home() {
                     ))}
                   </div>
 
-                  <form onSubmit={handleTerminalSubmit} className="terminal-input-form">
-                    <span className="terminal-prompt text-green font-bold">$ </span>
+                  <form
+                    onSubmit={handleTerminalSubmit}
+                    className="terminal-input-form"
+                  >
+                    <span className="terminal-prompt text-green font-bold">
+                      ${" "}
+                    </span>
                     <input
                       ref={terminalInputRef}
                       type="text"
@@ -1195,16 +1453,21 @@ export default function Home() {
                   </form>
                 </div>
               )}
-
             </div>
           </div>
 
           {/* --- BOTTOM LUALINE STATUSLINE --- */}
           <div className="lualine-bar">
             {/* Mode block */}
-            <div className={`lualine-section mode-block ${
-              vimMode === "NORMAL" ? "mode-normal" : vimMode === "INSERT" ? "mode-insert" : "mode-command"
-            }`}>
+            <div
+              className={`lualine-section mode-block ${
+                vimMode === "NORMAL"
+                  ? "mode-normal"
+                  : vimMode === "INSERT"
+                    ? "mode-insert"
+                    : "mode-command"
+              }`}
+            >
               {vimMode}
             </div>
 
@@ -1226,9 +1489,7 @@ export default function Home() {
             </div>
 
             {/* File stats */}
-            <div className="lualine-section stats-block">
-              utf-8 [unix]
-            </div>
+            <div className="lualine-section stats-block">utf-8 [unix]</div>
 
             {/* Cursor position */}
             <div className="lualine-section cursor-block">
@@ -1264,13 +1525,13 @@ export default function Home() {
       {telescopeOpen && (
         <div className="telescope-overlay">
           <div className="telescope-window">
-            
             {/* Results Title bar */}
             <div className="telescope-header">
               <div className="flex items-center gap-2">
                 <Search size={16} className="text-blue" />
                 <span className="font-bold text-white text-xs uppercase tracking-wide">
-                  Telescope {telescopeType === "files" ? "Find Files" : "Live Grep"}
+                  Telescope{" "}
+                  {telescopeType === "files" ? "Find Files" : "Live Grep"}
                 </span>
               </div>
               <span className="text-xs text-fg-dark">Press Esc to close</span>
@@ -1288,11 +1549,17 @@ export default function Home() {
                   >
                     <FileText size={14} className="text-cyan flex-shrink-0" />
                     <div className="flex-1 min-w-0">
-                      <div className="font-semibold text-white text-xs truncate">{file.name}</div>
-                      <div className="text-[10px] text-fg-dark truncate">{file.path}</div>
+                      <div className="font-semibold text-white text-xs truncate">
+                        {file.name}
+                      </div>
+                      <div className="text-[10px] text-fg-dark truncate">
+                        {file.path}
+                      </div>
                     </div>
                     {isSelected && (
-                      <span className="text-xs text-orange font-bold uppercase mr-2">Open</span>
+                      <span className="text-xs text-orange font-bold uppercase mr-2">
+                        Open
+                      </span>
                     )}
                   </div>
                 );
@@ -1317,10 +1584,13 @@ export default function Home() {
                   setTelescopeQuery(e.target.value);
                   setTelescopeIndex(0);
                 }}
-                placeholder={telescopeType === "files" ? "Search file names..." : "Grep text content..."}
+                placeholder={
+                  telescopeType === "files"
+                    ? "Search file names..."
+                    : "Grep text content..."
+                }
               />
             </div>
-            
           </div>
         </div>
       )}
@@ -1331,7 +1601,9 @@ export default function Home() {
       {view === "goodbye" && (
         <div className="dashboard-container text-center">
           <Zap size={48} className="text-orange mx-auto mb-6 animate-pulse" />
-          <h1 className="text-2xl font-bold text-white mb-2">Editor exited successfully</h1>
+          <h1 className="text-2xl font-bold text-white mb-2">
+            Editor exited successfully
+          </h1>
           <p className="text-sm text-fg-dark mb-6">
             Thank you for visiting Aditya Paul's Neovim themed portfolio!
           </p>
@@ -1388,14 +1660,32 @@ export default function Home() {
         }
 
         @keyframes slideIn {
-          from { transform: translateX(100%); opacity: 0; }
-          to { transform: translateX(0); opacity: 1; }
+          from {
+            transform: translateX(100%);
+            opacity: 0;
+          }
+          to {
+            transform: translateX(0);
+            opacity: 1;
+          }
         }
 
-        .toast-info { background: var(--bg-panel); color: var(--blue); }
-        .toast-success { background: var(--bg-panel); color: var(--green); }
-        .toast-warn { background: var(--bg-panel); color: var(--yellow); }
-        .toast-error { background: var(--bg-panel); color: var(--red); }
+        .toast-info {
+          background: var(--bg-panel);
+          color: var(--blue);
+        }
+        .toast-success {
+          background: var(--bg-panel);
+          color: var(--green);
+        }
+        .toast-warn {
+          background: var(--bg-panel);
+          color: var(--yellow);
+        }
+        .toast-error {
+          background: var(--bg-panel);
+          color: var(--red);
+        }
 
         /* Lazy.nvim Window */
         .lazy-manager-overlay {
@@ -1416,7 +1706,7 @@ export default function Home() {
           max-height: 600px;
           background: var(--bg-panel);
           border: 1px solid var(--border);
-          box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+          box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
           border-radius: 6px;
           display: flex;
           flex-direction: column;
@@ -1466,7 +1756,8 @@ export default function Home() {
           color: var(--fg-main);
         }
 
-        .lazy-menu-opt.active, .lazy-menu-opt:hover {
+        .lazy-menu-opt.active,
+        .lazy-menu-opt:hover {
           background-color: rgba(122, 162, 247, 0.1);
           color: var(--blue);
         }
@@ -1510,6 +1801,14 @@ export default function Home() {
           align-items: center;
           justify-content: space-between;
           padding: 0 0.5rem;
+        }
+
+        .buffer-tabs-list {
+          display: flex;
+          flex: 1;
+          align-items: center;
+          overflow-x: auto;
+          gap: 0.125rem;
         }
 
         .buffer-tab {
@@ -1589,7 +1888,8 @@ export default function Home() {
           transition: background-color 0.1s;
         }
 
-        .sidebar-row:hover, .sidebar-row.active {
+        .sidebar-row:hover,
+        .sidebar-row.active {
           background-color: rgba(122, 162, 247, 0.08);
         }
 
@@ -1614,9 +1914,15 @@ export default function Home() {
           align-items: center;
         }
 
-        .dir-icon { color: var(--blue); }
-        .file-icon { color: var(--fg-dark); }
-        .file-icon.active-text { color: var(--cyan); }
+        .dir-icon {
+          color: var(--blue);
+        }
+        .file-icon {
+          color: var(--fg-dark);
+        }
+        .file-icon.active-text {
+          color: var(--cyan);
+        }
 
         .active-text {
           font-weight: 600;
@@ -1725,22 +2031,50 @@ export default function Home() {
         }
 
         @keyframes blink {
-          50% { opacity: 0.3; }
+          50% {
+            opacity: 0.3;
+          }
         }
 
         /* Syntax Highlight Classes */
-        .ts-h1 { font-size: 1.2rem; margin-bottom: 0.5rem; }
-        .ts-h2 { font-size: 1.05rem; margin-top: 0.75rem; margin-bottom: 0.25rem; }
-        .ts-h3 { font-size: 0.95rem; margin-top: 0.5rem; }
+        .ts-h1 {
+          font-size: 1.2rem;
+          margin-bottom: 0.5rem;
+        }
+        .ts-h2 {
+          font-size: 1.05rem;
+          margin-top: 0.75rem;
+          margin-bottom: 0.25rem;
+        }
+        .ts-h3 {
+          font-size: 0.95rem;
+          margin-top: 0.5rem;
+        }
 
-        .text-blue { color: var(--blue); }
-        .text-purple { color: var(--purple); }
-        .text-cyan { color: var(--cyan); }
-        .text-orange { color: var(--orange); }
-        .text-yellow { color: var(--yellow); }
-        .text-green { color: var(--green); }
-        .text-fg-main { color: var(--fg-main); }
-        .text-fg-dark { color: var(--fg-dark); }
+        .text-blue {
+          color: var(--blue);
+        }
+        .text-purple {
+          color: var(--purple);
+        }
+        .text-cyan {
+          color: var(--cyan);
+        }
+        .text-orange {
+          color: var(--orange);
+        }
+        .text-yellow {
+          color: var(--yellow);
+        }
+        .text-green {
+          color: var(--green);
+        }
+        .text-fg-main {
+          color: var(--fg-main);
+        }
+        .text-fg-dark {
+          color: var(--fg-dark);
+        }
 
         .empty-workspace-screen {
           display: flex;
@@ -1769,13 +2103,28 @@ export default function Home() {
           gap: 0.25rem;
         }
 
-        .mode-block { font-weight: bold; text-transform: uppercase; color: var(--bg-panel); }
-        .mode-normal { background: var(--green); }
-        .mode-insert { background: var(--blue); }
-        .mode-command { background: var(--orange); }
+        .mode-block {
+          font-weight: bold;
+          text-transform: uppercase;
+          color: var(--bg-panel);
+        }
+        .mode-normal {
+          background: var(--green);
+        }
+        .mode-insert {
+          background: var(--blue);
+        }
+        .mode-command {
+          background: var(--orange);
+        }
 
-        .git-block { background: rgba(86, 95, 137, 0.25); color: var(--fg-main); }
-        .file-block { background: rgba(36, 40, 59, 0.6); }
+        .git-block {
+          background: rgba(86, 95, 137, 0.25);
+          color: var(--fg-main);
+        }
+        .file-block {
+          background: rgba(36, 40, 59, 0.6);
+        }
 
         /* Command Line */
         .command-line-bar {
